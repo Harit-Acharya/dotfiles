@@ -1,0 +1,109 @@
+{
+    "workbench.colorTheme": "One Dark Pro Mix",
+    "editor.fontFamily": "Fira Code Retina , Menlo, Monaco, 'Courier New', monospace",
+    "editor.fontLigatures": true,
+    "terminal.integrated.fontFamily": "Fira Code Retina",
+    "editor.detectIndentation": false,
+    "editor.stickyScroll.enabled": true,
+    "C_Cpp.default.cppStandard": "c++17",
+    "editor.accessibilitySupport": "off",
+    "remote.SSH.remotePlatform": {
+        "sandbox.co1q32.csb": "linux",
+        "sandbox.y8sdw4.csb": "linux",
+        "sandbox.p8djck.csb": "linux",
+        "calcom-calcom-sgcqmdcxjue.vss.gitpod.io": "linux"
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[python]": {
+        "editor.formatOnType": true
+    },
+    "workbench.editor.enablePreview": false,
+    "codesandbox.currentWorkspace": "9b7344bf-e667-44a6-af43-bd941c91512d",
+    "remote.SSH.defaultExtensions": [
+        "gitpod.gitpod-remote-ssh"
+    ],
+    "cmake.configureOnOpen": true,
+    "remote.autoForwardPortsSource": "hybrid",
+    "redhat.telemetry.enabled": false,
+    "java.completion.favoriteStaticMembers": [
+        "org.junit.Assert.*",
+        "org.junit.Assume.*",
+        "org.junit.jupiter.api.Assertions.*",
+        "org.junit.jupiter.api.Assumptions.*",
+        "org.junit.jupiter.api.DynamicContainer.*",
+        "org.junit.jupiter.api.DynamicTest.*",
+        "org.mockito.Mockito.*",
+        "org.mockito.ArgumentMatchers.*",
+        "org.mockito.Answers.*"
+    ],
+    "cmake.pinnedCommands": [
+        "workbench.action.tasks.configureTaskRunner",
+        "workbench.action.tasks.runTask"
+    ],
+    "gitlens.launchpad.indicator.enabled": false,
+    "bracket-pair-colorizer-2.depreciation-notice": false,
+    "workbench.iconTheme": "vscode-icons",
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[html]": {
+        "editor.defaultFormatter": "vscode.html-language-features"
+    },
+    "vsicons.dontShowNewVersionMessage": true,
+    "http.proxySupport": "off",
+    "git.openRepositoryInParentFolders": "always",
+    "liveServer.settings.donotShowInfoMsg": true,
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "terminal.integrated.fontLigatures": true,
+    "terminal.integrated.cursorBlinking": true,
+    "explorer.confirmDragAndDrop": false,
+    "git.confirmSync": false,
+    "workbench.startupEditor": "none",
+    "terminal.integrated.profiles.osx": {
+        "bash": {
+            "path": "bash",
+            "args": [
+                "-l"
+            ],
+            "icon": "terminal-bash"
+        },
+        "zsh": {
+            "path": "zsh",
+            "args": [
+                "-l"
+            ]
+        },
+        "fish": {
+            "path": "fish",
+            "args": [
+                "-l"
+            ]
+        },
+        "tmux": {
+            "path": "tmux",
+            "icon": "terminal-tmux"
+        },
+        "pwsh": {
+            "path": "pwsh",
+            "icon": "terminal-powershell"
+        },
+    },
+    "security.workspace.trust.untrustedFiles": "open",
+    "python.createEnvironment.trigger": "off",
+    "workbench.editorAssociations": {   
+        "*.md": "vscode.markdown.preview.editor",
+    },
+    "python.defaultInterpreterPath": "/usr/local/bin/python3"
+
+}
