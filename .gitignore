@@ -1,0 +1,5 @@
+.DS_Store
+.zshrc.local
+.zshenv.local
+.bash_profile_backend.local
+.config/settings.local.json

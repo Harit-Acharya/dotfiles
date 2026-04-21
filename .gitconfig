@@ -1,0 +1,11 @@
+[user]
+	email = haachary@cisco.com
+	name = Harit-Acharya
+[core]
+	autocrlf = false
+[credential "https://github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential

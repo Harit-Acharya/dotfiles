@@ -1,0 +1,18 @@
+# # Load asdf (ensure asdf is installed and sourced in your main .bash_profile or .zshrc)
+# . "$HOME/.asdf/asdf.sh"
+# . "$HOME/.asdf/completions/asdf.bash"
+
+asdf shell java temurin-11.0.17+8
+
+export M2_REPO="$HOME/M2_REPO/.m2/repository/"
+export JAVA_HOME=$(asdf where java)
+export MAVEN_OPTS="-Djdk.home=$JAVA_HOME -Djdk18u66.64bit.home=$JAVA_HOME -Dmaven.repo.local=$HOME/M2_REPO/.m2/repository -Xmx1024m -Xms1024m -Djava.versions=/Library/Java/JavaVirtualMachines/ -Dcisco.site=blr -Dcisco.site=bms"
+export LANG='en_US.UTF-8'
+export JAVA_TOOL_OPTIONS='-Dfile.encoding=Cp1252'
+export BUILD_FASTER=true
+export SF_PREFIX=$HOME/GWT_BUILD_OUTPUT/sfBuilds
+export WORKSPACE=$HOME/Perforce/haachary_IMS_PRE_10_5/firepower/ims/IMS_PRE_10_5// 
+export PATH=$PATH:~/tools/apache-maven-3.6.2/bin/:~/tools/apache-ant-1.9.13/bin/ 
+
+# Load machine-specific overrides and secrets.
+[[ -f "$HOME/.bash_profile_backend.local" ]] && source "$HOME/.bash_profile_backend.local"
